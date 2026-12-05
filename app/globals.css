@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@theme {
+  --font-sans: var(--font-montserrat);
+
+  /* Dark theme colors (default) */
+  --color-background: #3d3d3d;
+  --color-foreground: #d3dad9;
+  --color-card: #44444e;
+  --color-card-foreground: #d3dad9;
+  --color-popover: #44444e;
+  --color-popover-foreground: #d3dad9;
+  --color-primary: #715a5a;
+  --color-primary-foreground: #d3dad9;
+  --color-secondary: #44444e;
+  --color-secondary-foreground: #d3dad9;
+  --color-muted: #37353e;
+  --color-muted-foreground: #d3dad9;
+  --color-accent: #715a5a;
+  --color-accent-foreground: #d3dad9;
+  --color-destructive: #d9534f;
+  --color-destructive-foreground: #d3dad9;
+  --color-border: #715a5a;
+  --color-input: #44444e;
+  --color-ring: #715a5a;
+  --radius: 0.5rem;
+
+  /* Custom palette colors */
+  --color-primary-dark: #37353e;
+  --color-primary-panel: #44444e;
+  --color-primary-accent: #715a5a;
+  --color-primary-text: #d3dad9;
+
+  /* Light theme equivalents */
+  --color-light-bg: #fafafa;
+  --color-light-panel: #ffffff;
+  --color-light-accent: #8b7355;
+  --color-light-text: #2c2a33;
+
+  /* Sentiment colors */
+  --color-sentiment-positive: #00a86b;
+  --color-sentiment-negative: #d9534f;
+  --color-sentiment-neutral: #6b7280;
+}
+
+.light {
+  /* Light theme colors */
+  --color-background: #fafafa;
+  --color-foreground: #2c2a33;
+  --color-card: #ffffff;
+  --color-card-foreground: #2c2a33;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #2c2a33;
+  --color-primary: #8b7355;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f5f5f5;
+  --color-secondary-foreground: #2c2a33;
+  --color-muted: #f5f5f5;
+  --color-muted-foreground: #6b6b6b;
+  --color-accent: #8b7355;
+  --color-accent-foreground: #ffffff;
+  --color-destructive: #d9534f;
+  --color-destructive-foreground: #ffffff;
+  --color-border: #e5e5e5;
+  --color-input: #ffffff;
+  --color-ring: #8b7355;
+
+  /* Update custom palette for light mode */
+  --color-primary-dark: #fafafa;
+  --color-primary-panel: #ffffff;
+  --color-primary-accent: #8b7355;
+  --color-primary-text: #2c2a33;
+}
+
+/* Custom scrollbar for both themes */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(from var(--color-background) r g b);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(from var(--color-accent) r g b);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(from var(--color-accent) r g b / 0.8);
+}
+
+/* Smooth transitions for theme switching */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Focus styles for accessibility */
+.focus-visible:focus {
+  outline: 2px solid rgb(from var(--color-accent) r g b);
+  outline-offset: 2px;
+}
+
+/* Custom utility classes */
+.glass-effect {
+  backdrop-filter: blur(10px);
+  background: rgb(from var(--color-card) r g b / 0.8);
+}
+
+.sentiment-positive {
+  color: var(--color-sentiment-positive);
+}
+
+.sentiment-negative {
+  color: var(--color-sentiment-negative);
+}
+
+.sentiment-neutral {
+  color: var(--color-sentiment-neutral);
+}
+
+/* Improved text rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: #000000;
+    --color-foreground: #000000;
+  }
+
+  .light {
+    --color-border: #000000;
+    --color-foreground: #000000;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}
+
+/* Line clamping utility */
+.line-clamp-1 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.line-clamp-3 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}

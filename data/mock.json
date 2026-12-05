@@ -1,0 +1,103 @@
+{
+  "companies": [
+    {
+      "id": "NVDA",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "logo": "/placeholder.svg?height=32&width=32",
+      "sector": "Technology",
+      "marketCap": "1.2T",
+      "ipoDate": "1999-01-22",
+      "currentSentiment": "positive",
+      "sentimentScore": 0.78
+    },
+    {
+      "id": "TSLA",
+      "ticker": "TSLA",
+      "name": "Tesla Inc",
+      "logo": "/placeholder.svg?height=32&width=32",
+      "sector": "Automotive",
+      "marketCap": "800B",
+      "ipoDate": "2010-06-29",
+      "currentSentiment": "neutral",
+      "sentimentScore": 0.12
+    },
+    {
+      "id": "AAPL",
+      "ticker": "AAPL",
+      "name": "Apple Inc",
+      "logo": "/placeholder.svg?height=32&width=32",
+      "sector": "Technology",
+      "marketCap": "3.0T",
+      "ipoDate": "1980-12-12",
+      "currentSentiment": "positive",
+      "sentimentScore": 0.65
+    }
+  ],
+  "sentimentTimeline": {
+    "NVDA": [
+      { "timestamp": "2024-01-01T00:00:00Z", "sentiment": 0.65, "volume": 1200 },
+      { "timestamp": "2024-01-02T00:00:00Z", "sentiment": 0.72, "volume": 1350 },
+      { "timestamp": "2024-01-03T00:00:00Z", "sentiment": 0.78, "volume": 1100 },
+      { "timestamp": "2024-01-04T00:00:00Z", "sentiment": 0.82, "volume": 1450 },
+      { "timestamp": "2024-01-05T00:00:00Z", "sentiment": 0.75, "volume": 1300 }
+    ],
+    "TSLA": [
+      { "timestamp": "2024-01-01T00:00:00Z", "sentiment": 0.25, "volume": 800 },
+      { "timestamp": "2024-01-02T00:00:00Z", "sentiment": 0.15, "volume": 950 },
+      { "timestamp": "2024-01-03T00:00:00Z", "sentiment": 0.08, "volume": 750 },
+      { "timestamp": "2024-01-04T00:00:00Z", "sentiment": 0.12, "volume": 1100 },
+      { "timestamp": "2024-01-05T00:00:00Z", "sentiment": 0.18, "volume": 900 }
+    ],
+    "AAPL": [
+      { "timestamp": "2024-01-01T00:00:00Z", "sentiment": 0.55, "volume": 2200 },
+      { "timestamp": "2024-01-02T00:00:00Z", "sentiment": 0.62, "volume": 2100 },
+      { "timestamp": "2024-01-03T00:00:00Z", "sentiment": 0.68, "volume": 2350 },
+      { "timestamp": "2024-01-04T00:00:00Z", "sentiment": 0.65, "volume": 2000 },
+      { "timestamp": "2024-01-05T00:00:00Z", "sentiment": 0.7, "volume": 2150 }
+    ]
+  },
+  "news": [
+    {
+      "id": "1",
+      "title": "NVIDIA Reports Record Q4 Earnings Driven by AI Demand",
+      "excerpt": "NVIDIA's latest quarterly results show unprecedented growth in data center revenue, fueled by artificial intelligence applications.",
+      "thumbnail": "/placeholder.svg?height=200&width=300",
+      "date": "2024-01-05T10:30:00Z",
+      "source": "Financial Times",
+      "ticker": "NVDA",
+      "sentiment": "positive",
+      "content": "Full article content would go here..."
+    },
+    {
+      "id": "2",
+      "title": "Tesla Faces Production Challenges in Q1 2024",
+      "excerpt": "Manufacturing delays and supply chain issues continue to impact Tesla's production targets for the first quarter.",
+      "thumbnail": "/placeholder.svg?height=200&width=300",
+      "date": "2024-01-04T14:15:00Z",
+      "source": "Reuters",
+      "ticker": "TSLA",
+      "sentiment": "negative",
+      "content": "Full article content would go here..."
+    },
+    {
+      "id": "3",
+      "title": "Apple Vision Pro Launch Exceeds Expectations",
+      "excerpt": "Early sales data suggests strong consumer interest in Apple's new mixed reality headset despite premium pricing.",
+      "thumbnail": "/placeholder.svg?height=200&width=300",
+      "date": "2024-01-03T09:45:00Z",
+      "source": "TechCrunch",
+      "ticker": "AAPL",
+      "sentiment": "positive",
+      "content": "Full article content would go here..."
+    }
+  ],
+  "industries": [
+    { "id": "tech", "name": "Technology", "icon": "💻" },
+    { "id": "healthcare", "name": "Healthcare", "icon": "🏥" },
+    { "id": "finance", "name": "Financial Services", "icon": "🏦" },
+    { "id": "energy", "name": "Energy", "icon": "⚡" },
+    { "id": "automotive", "name": "Automotive", "icon": "🚗" },
+    { "id": "retail", "name": "Retail", "icon": "🛍️" }
+  ]
+}
